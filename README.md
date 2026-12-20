@@ -172,12 +172,7 @@
 
 <summary>Ответ</summary>
 
-![image](img/01.png)
-
-
-```yaml
-
-```
+![image](img/03.01.png)
 
 </details>
 
