@@ -94,7 +94,7 @@
 
 <summary>Ответ</summary>
 
-[First commit](https://github.com/DemOnMaF/homeworks-GIT/compare/main...master)
+[First commit](https://github.com/DemOnMaF/homeworks-GIT/commit/8a90212e4fbe272fab8e5eb6d44cdfbee111b3dc)
 
 
 </details>
@@ -107,9 +107,35 @@
 **Что нужно сделать:**
 
 1. Создайте файл .gitignore (обратите внимание на точку в начале файла) и проверьте его статус сразу после создания.
+
+<details>
+
+<summary>Ответ</summary>
+
+![image](img/02.01.png)
+
+</details>
+
 2. Добавьте файл .gitignore в следующий коммит git add....
+
+<details>
+
+<summary>Ответ</summary>
+
+![image](img/02.02.png)
+
+</details>
+
 3. Напишите правила в этом файле, чтобы игнорировать любые файлы .pyc, а также все файлы в директории cache.
 4. Сделайте коммит и пуш.
+
+<details>
+
+<summary>Ответ</summary>
+
+![image](img/02.04.png)
+
+</details>
 
 
 В качестве ответа добавьте ссылку на этот коммит в ваш md-файл с решением.
@@ -120,12 +146,7 @@
 
 <summary>Ответ</summary>
 
-![image](img/01.png)
-
-
-```yaml
-
-```
+[Second commit](https://github.com/DemOnMaF/homeworks-GIT/commit/e48fba3f629c441352231ba5354d6e98f8255e5a)
 
 </details>
 
