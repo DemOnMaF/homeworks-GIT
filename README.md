@@ -16,11 +16,6 @@
 
 ![image](img/05.png)
 
-
-```yaml
-
-```
-
 </details>
 
 6. Выполните команду git status и запомните результат.
@@ -30,11 +25,6 @@
 <summary>Ответ</summary>
 
 ![image](img/06.png)
-
-
-```yaml
-
-```
 
 </details>
 
@@ -47,11 +37,6 @@
 
 ![image](img/06.png)
 
-
-```yaml
-
-```
-
 </details>
 
 9. Посмотрите изменения в файле README.md, выполнив команды git diff и git diff --staged.
@@ -62,6 +47,37 @@
 
 ![image](img/09.png)
 
+</details>
+
+10. Переведите файл в состояние staged или, как говорят, добавьте файл в коммит, командой git add README.md.
+11. Ещё раз выполните команды git diff и git diff --staged.
+
+<details>
+
+<summary>Ответ</summary>
+
+![image](img/10.png)
+
+</details>
+
+12. Теперь можно сделать коммит git commit -m 'First commit'.
+
+<details>
+
+<summary>Ответ</summary>
+
+![image](img/12.png)
+
+</details>
+
+13. Сделайте git push origin master.
+
+<details>
+
+<summary>Ответ</summary>
+
+![image](img/13.png)
+
 
 ```yaml
 
@@ -70,23 +86,16 @@
 </details>
 
 
-10. Переведите файл в состояние staged или, как говорят, добавьте файл в коммит, командой git add README.md.
-11. Ещё раз выполните команды git diff и git diff --staged.
-12. Теперь можно сделать коммит git commit -m 'First commit'.
-13. Сделайте git push origin master.
-
 В качестве ответа добавьте ссылку на этот коммит в ваш md-файл с решением.
+
+
 
 <details>
 
 <summary>Ответ</summary>
 
-![image](img/01.png)
+[First commit](https://github.com/DemOnMaF/homeworks-GIT/compare/main...master)
 
-
-```yaml
-
-```
 
 </details>
 
@@ -104,6 +113,8 @@
 
 
 В качестве ответа добавьте ссылку на этот коммит в ваш md-файл с решением.
+
+
 
 <details>
 
@@ -152,4 +163,3 @@
 
 ---
 
-[Руководство по оформлению Markdown файлов](https://gist.github.com/Jekins/2bf2d0638163f1294637#Code)
